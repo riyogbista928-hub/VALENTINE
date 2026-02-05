@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gokuldham Special Invitation 💖</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      max-width: 400px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    h1 {
+      color: #e91e63;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .heart {
+      font-size: 40px;
+      animation: beat 1s infinite;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    button {
+      background: #e91e63;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    button:hover {
+      background: #d81b60;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Gokuldham Special 💕</h1>
+    <p>
+      Jethalal jitna nervous hoon,<br>
+      Tapu jitna excited hoon,<br>
+      aur Bhide jitna serious hoon…
+    </p>
+
+    <p>
+      Kyunki Valentine’s Day pe<br>
+      sirf ek hi sawaal poochna hai ❤️
+    </p>
+
+    <div class="heart">💖</div>
+
+    <h2>Will you be my Valentine?</h2>
+
+    <button onclick="alert('She said YES in my heart 💘')">
+      Yes 💕
+    </button>
+  </div>
+
+</body>
+</html>
